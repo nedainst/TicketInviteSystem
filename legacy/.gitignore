@@ -1,0 +1,32 @@
+# Generated QR Codes
+qrcodes/*.png
+qrcodes/*.jpg
+qrcodes/*.jpeg
+
+# Keep the folder but ignore files inside
+!qrcodes/.gitkeep
+
+# Configuration (if contains sensitive data)
+# config.php
+
+# IDE Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+*.cache
+
+# Backup Files
+*.bak
+*.backup
+*~
